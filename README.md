@@ -1,10 +1,9 @@
-# Meet Atzin Escandia Your Creative Software Engineer!
+# Hey, I'm Atzin!
 
-# 🫧 [www.atzinescandia.dev](https://atzinescandia.dev) 
+Senior Frontend Engineer · Developer/Designer
 
-✷ Software Engineer
-✿ Coding is my ♡ language
-☻ For aesthetic animations ➧ info@atzinescandia.dev
-★ The premium developer portfolio ⤵
+Specialising in React, Next.js, TypeScript and advanced web animations
+Currently building [Brindie](https://brindie.co) ♡,  beautiful pages for community events
 
-☻ [Neon Developer Portfolio](https://neon-developer-portfolio.vercel.app/)
+✷ Web animations · GSAP · Framer Motion · WebGL  
+✷ 8+ years building products people actually use  
