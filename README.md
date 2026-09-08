@@ -1,6 +1,6 @@
 # Hey, I'm Atzin!
 
-Senior Frontend Engineer · Developer/Designer
+Senior Frontend Engineer | React, Next.js, TypeScript | Founder @ Brindie
 
 Specialising in React, Next.js, TypeScript and advanced web animations
 Currently building [Brindie](https://brindie.co) ♡,  beautiful pages for community events
